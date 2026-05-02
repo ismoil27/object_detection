@@ -1,0 +1,6 @@
+# Virtual Environment
+venv/
+.venv/
+
+# AI models
+yolo26n.pt
