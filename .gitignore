@@ -4,3 +4,8 @@ venv/
 
 # AI models
 yolo26n.pt
+runs/
+
+# Dataset
+dataset/
+
